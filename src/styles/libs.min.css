@@ -58,42 +58,42 @@ button:focus:active {
 
 @font-face {
     font-family: Gilroy;
-    src: url(../fonts/Gilroy-Regular.eot) format('embedded-opentype'), url(../fonts/Gilroy-Regular.woff) format('woff'), url(../fonts/Gilroy-Regular.ttf) format('truetype'), url(../fonts/Gilroy-Regular.svg) format('svg');
+    src: url(/src/assets/fonts/Gilroy-Regular.eot) format('embedded-opentype'), url(/src/assets/fonts/Gilroy-Regular.woff) format('woff'), url(/src/assets/fonts/Gilroy-Regular.ttf) format('truetype'), url(/src/assets/fonts/Gilroy-Regular.svg) format('svg');
     font-weight: 400;
     font-style: normal
 }
 
 @font-face {
     font-family: Gilroy;
-    src: url(../fonts/Gilroy-Bold.eot) format('embedded-opentype'), url(../fonts/Gilroy-Bold.woff) format('woff'), url(../fonts/Gilroy-Bold.ttf) format('truetype'), url(../fonts/Gilroy-Bold.svg) format('svg');
+    src: url(/src/assets/fonts/Gilroy-Bold.eot) format('embedded-opentype'), url(/src/assets/fonts/Gilroy-Bold.woff) format('woff'), url(/src/assets/fonts/Gilroy-Bold.ttf) format('truetype'), url(/src/assets/fonts/Gilroy-Bold.svg) format('svg');
     font-weight: 700;
     font-style: normal
 }
 
 @font-face {
     font-family: Gilroy;
-    src: url(../fonts/Gilroy-UltraLight.eot) format('embedded-opentype'), url(../fonts/Gilroy-UltraLight.woff) format('woff'), url(../fonts/Gilroy-UltraLight.ttf) format('truetype'), url(../fonts/Gilroy-UltraLight.svg) format('svg');
+    src: url(/src/assets/fonts/Gilroy-UltraLight.eot) format('embedded-opentype'), url(/src/assets/fonts/Gilroy-UltraLight.woff) format('woff'), url(/src/assets/fonts/Gilroy-UltraLight.ttf) format('truetype'), url(/src/assets/fonts/Gilroy-UltraLight.svg) format('svg');
     font-weight: 300;
     font-style: normal
 }
 
 @font-face {
     font-family: Gilroy;
-    src: url(../fonts/Gilroy-Medium.eot) format('embedded-opentype'), url(../fonts/Gilroy-Medium.woff) format('woff'), url(../fonts/Gilroy-Medium.ttf) format('truetype'), url(../fonts/Gilroy-Medium.svg) format('svg');
+    src: url(/src/assets/fonts/Gilroy-Medium.eot) format('embedded-opentype'), url(/src/assets/fonts/Gilroy-Medium.woff) format('woff'), url(/src/assets/fonts/Gilroy-Medium.ttf) format('truetype'), url(/src/assets/fonts/Gilroy-Medium.svg) format('svg');
     font-weight: 500;
     font-style: normal
 }
 
 @font-face {
     font-family: Gilroy;
-    src: url(../fonts/Gilroy-ExtraBold.eot) format('embedded-opentype'), url(../fonts/Gilroy-ExtraBold.woff) format('woff'), url(../fonts/Gilroy-ExtraBold.ttf) format('truetype'), url(../fonts/Gilroy-ExtraBold.svg) format('svg');
+    src: url(/src/assets/fonts/Gilroy-ExtraBold.eot) format('embedded-opentype'), url(/src/assets/fonts/Gilroy-ExtraBold.woff) format('woff'), url(/src/assets/fonts/Gilroy-ExtraBold.ttf) format('truetype'), url(/src/assets/fonts/Gilroy-ExtraBold.svg) format('svg');
     font-weight: 900;
     font-style: normal
 }
 
 @font-face {
     font-family: Gilroy-SemiBold;
-    src: url(../fonts/Gilroy-SemiBold.eot) format('embedded-opentype'), url(../fonts/Gilroy-SemiBold.woff) format('woff'), url(../fonts/Gilroy-SemiBold.ttf) format('truetype'), url(../fonts/Gilroy-SemiBold.svg) format('svg');
+    src: url(/src/assets/fonts/Gilroy-SemiBold.eot) format('embedded-opentype'), url(/src/assets/fonts/Gilroy-SemiBold.woff) format('woff'), url(/src/assets/fonts/Gilroy-SemiBold.ttf) format('truetype'), url(/src/assets/fonts/Gilroy-SemiBold.svg) format('svg');
     font-weight: 600;
     font-style: normal
 }
