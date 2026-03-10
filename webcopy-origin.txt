@@ -1,0 +1,1652 @@
+Uri: https://cdn.jsdelivr.net/gh/fancyapps/fancybox@3.5.7/dist/jquery.fancybox.min.css?ver=2babf931754a4730e3863f60702b1d82
+File Name: C:\Downloaded Web Sites\thepastry.nl\gh\fancyapps\fancybox@3.5.7\dist\jquery.fancybox.min.css
+Content Type: text/css
+
+Uri: https://cdn.jsdelivr.net/gh/fancyapps/fancybox@3.5.7/dist/jquery.fancybox.min.js?ver=1.0
+File Name: C:\Downloaded Web Sites\thepastry.nl\gh\fancyapps\fancybox@3.5.7\dist\jquery.fancybox.min.js
+Content Type: application/javascript
+
+Uri: https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/ajax-loader.gif
+File Name: C:\Downloaded Web Sites\thepastry.nl\npm\slick-carousel@1.8.1\slick\ajax-loader.gif
+Content Type: image/gif
+
+Uri: https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/fonts/slick.eot
+File Name: C:\Downloaded Web Sites\thepastry.nl\npm\slick-carousel@1.8.1\slick\fonts\slick.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/fonts/slick.eot?
+File Name: C:\Downloaded Web Sites\thepastry.nl\npm\slick-carousel@1.8.1\slick\fonts\slick-1.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/fonts/slick.svg
+File Name: C:\Downloaded Web Sites\thepastry.nl\npm\slick-carousel@1.8.1\slick\fonts\slick.svg
+Content Type: image/svg+xml
+
+Uri: https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/fonts/slick.ttf
+File Name: C:\Downloaded Web Sites\thepastry.nl\npm\slick-carousel@1.8.1\slick\fonts\slick.ttf
+Content Type: font/ttf
+
+Uri: https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/fonts/slick.woff
+File Name: C:\Downloaded Web Sites\thepastry.nl\npm\slick-carousel@1.8.1\slick\fonts\slick.woff
+Content Type: font/woff
+
+Uri: https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css?ver=2babf931754a4730e3863f60702b1d82
+File Name: C:\Downloaded Web Sites\thepastry.nl\npm\slick-carousel@1.8.1\slick\slick-theme.css
+Content Type: text/css
+
+Uri: https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css?ver=2babf931754a4730e3863f60702b1d82
+File Name: C:\Downloaded Web Sites\thepastry.nl\npm\slick-carousel@1.8.1\slick\slick.css
+Content Type: text/css
+
+Uri: https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js?ver=1.8.1
+File Name: C:\Downloaded Web Sites\thepastry.nl\npm\slick-carousel@1.8.1\slick\slick.min.js
+Content Type: application/javascript
+
+Uri: https://mc.yandex.ru/watch/62184133
+File Name: C:\Downloaded Web Sites\thepastry.nl\watch\62184133
+Content Type: image/gif
+
+Uri: https://media.multisafepay.com/img/methods/3x/ideal.png
+File Name: C:\Downloaded Web Sites\thepastry.nl\img\methods\3x\ideal.png
+Content Type: image/png
+
+Uri: https://media.multisafepay.com/img/methods/3x/master.png
+File Name: C:\Downloaded Web Sites\thepastry.nl\img\methods\3x\master.png
+Content Type: image/png
+
+Uri: https://media.multisafepay.com/img/methods/3x/visa.png
+File Name: C:\Downloaded Web Sites\thepastry.nl\img\methods\3x\visa.png
+Content Type: image/png
+
+Uri: https://pay.multisafepay.com/sdk/components/v2/components.css?ver=6.8.3
+File Name: C:\Downloaded Web Sites\thepastry.nl\sdk\components\v2\components.css
+Content Type: text/css
+
+Uri: https://pay.multisafepay.com/sdk/components/v2/components.js?ver=6.8.3
+File Name: C:\Downloaded Web Sites\thepastry.nl\sdk\components\v2\components.js
+Content Type: application/javascript
+
+Uri: https://thepastry.nl/
+File Name: C:\Downloaded Web Sites\thepastry.nl\index.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/cart/
+File Name: C:\Downloaded Web Sites\thepastry.nl\cart\index.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/cart/?remove_item=03afdbd66e7929b125f8597834fa83a4&_wpnonce=c09ca00ae4
+File Name: C:\Downloaded Web Sites\thepastry.nl\cart\index-4.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/cart/?remove_item=075f5ac35e18e14b86e34d2ac67e481b&_wpnonce=c09ca00ae4
+File Name: C:\Downloaded Web Sites\thepastry.nl\cart\index-8.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/cart/?remove_item=0d8540cc3ffc44e161a736ff4f085e58&_wpnonce=c09ca00ae4
+File Name: C:\Downloaded Web Sites\thepastry.nl\cart\index-14.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/cart/?remove_item=1a101de99f73f5692b4f765a2c720a7b&_wpnonce=c09ca00ae4
+File Name: C:\Downloaded Web Sites\thepastry.nl\cart\index-16.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/cart/?remove_item=2c4afe2222f79cf2787b0f3e7b28b936&_wpnonce=c09ca00ae4
+File Name: C:\Downloaded Web Sites\thepastry.nl\cart\index-13.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/cart/?remove_item=3295c76acbf4caaed33c36b1b5fc2cb1&_wpnonce=c09ca00ae4
+File Name: C:\Downloaded Web Sites\thepastry.nl\cart\index-7.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/cart/?remove_item=3416a75f4cea9109507cacd8e2f2aefc&_wpnonce=c09ca00ae4
+File Name: C:\Downloaded Web Sites\thepastry.nl\cart\index-1.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/cart/?remove_item=35e144bd64e70e8df3c89e6d4569ff76&_wpnonce=c09ca00ae4
+File Name: C:\Downloaded Web Sites\thepastry.nl\cart\index-18.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/cart/?remove_item=3dffc666e9c911db759e71bf211fba8f&_wpnonce=c09ca00ae4
+File Name: C:\Downloaded Web Sites\thepastry.nl\cart\index-19.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/cart/?remove_item=44f683a84163b3523afe57c2e008bc8c&_wpnonce=c09ca00ae4
+File Name: C:\Downloaded Web Sites\thepastry.nl\cart\index-3.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/cart/?remove_item=457be9e6cc53fa9d2d592664636b3693&_wpnonce=c09ca00ae4
+File Name: C:\Downloaded Web Sites\thepastry.nl\cart\index-15.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/cart/?remove_item=570eff6877c0220f97a006d8d82681fd&_wpnonce=c09ca00ae4
+File Name: C:\Downloaded Web Sites\thepastry.nl\cart\index-12.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/cart/?remove_item=67ffa450f4a02591e4fc76b9c10442da&_wpnonce=c09ca00ae4
+File Name: C:\Downloaded Web Sites\thepastry.nl\cart\index-20.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/cart/?remove_item=6c322f7cb3f1449fb8b16df0b645a6fe&_wpnonce=c09ca00ae4
+File Name: C:\Downloaded Web Sites\thepastry.nl\cart\index-9.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/cart/?remove_item=7f240a459185bb00b14b80975ffbff3d&_wpnonce=c09ca00ae4
+File Name: C:\Downloaded Web Sites\thepastry.nl\cart\index-10.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/cart/?remove_item=7f39f8317fbdb1988ef4c628eba02591&_wpnonce=c09ca00ae4
+File Name: C:\Downloaded Web Sites\thepastry.nl\cart\index-2.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/cart/?remove_item=8c4959ab8975959724411a04ba84de6e&_wpnonce=c09ca00ae4
+File Name: C:\Downloaded Web Sites\thepastry.nl\cart\index-11.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/cart/?remove_item=8d1145f387fcc4be4f6a761f18c5e477&_wpnonce=c09ca00ae4
+File Name: C:\Downloaded Web Sites\thepastry.nl\cart\index-17.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/cart/?remove_item=a5bba44bdc2e6cbba0ac6bb8348e8f07&_wpnonce=c09ca00ae4
+File Name: C:\Downloaded Web Sites\thepastry.nl\cart\index-21.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/cart/?remove_item=ea5d2f1c4608232e07d3aa3d998e5135&_wpnonce=c09ca00ae4
+File Name: C:\Downloaded Web Sites\thepastry.nl\cart\index-5.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/cart/?remove_item=fc490ca45c00b1249bbe3554a4fdf6fb&_wpnonce=c09ca00ae4
+File Name: C:\Downloaded Web Sites\thepastry.nl\cart\index-6.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/en/
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\index.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/en/cart/
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\cart\index.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/en/cart/?remove_item=03afdbd66e7929b125f8597834fa83a4&_wpnonce=c09ca00ae4
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\cart\index-4.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/en/cart/?remove_item=1a101de99f73f5692b4f765a2c720a7b&_wpnonce=c09ca00ae4
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\cart\index-9.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/en/cart/?remove_item=3295c76acbf4caaed33c36b1b5fc2cb1&_wpnonce=c09ca00ae4
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\cart\index-7.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/en/cart/?remove_item=3416a75f4cea9109507cacd8e2f2aefc&_wpnonce=c09ca00ae4
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\cart\index-1.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/en/cart/?remove_item=35e144bd64e70e8df3c89e6d4569ff76&_wpnonce=c09ca00ae4
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\cart\index-11.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/en/cart/?remove_item=3dffc666e9c911db759e71bf211fba8f&_wpnonce=c09ca00ae4
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\cart\index-12.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/en/cart/?remove_item=44f683a84163b3523afe57c2e008bc8c&_wpnonce=c09ca00ae4
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\cart\index-3.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/en/cart/?remove_item=457be9e6cc53fa9d2d592664636b3693&_wpnonce=c09ca00ae4
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\cart\index-8.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/en/cart/?remove_item=67ffa450f4a02591e4fc76b9c10442da&_wpnonce=c09ca00ae4
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\cart\index-13.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/en/cart/?remove_item=7f39f8317fbdb1988ef4c628eba02591&_wpnonce=c09ca00ae4
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\cart\index-2.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/en/cart/?remove_item=8d1145f387fcc4be4f6a761f18c5e477&_wpnonce=c09ca00ae4
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\cart\index-10.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/en/cart/?remove_item=a5bba44bdc2e6cbba0ac6bb8348e8f07&_wpnonce=c09ca00ae4
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\cart\index-14.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/en/cart/?remove_item=ea5d2f1c4608232e07d3aa3d998e5135&_wpnonce=c09ca00ae4
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\cart\index-5.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/en/cart/?remove_item=fc490ca45c00b1249bbe3554a4fdf6fb&_wpnonce=c09ca00ae4
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\cart\index-6.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/en/cart/?undo_item=1a101de99f73f5692b4f765a2c720a7b&_wpnonce=c09ca00ae4
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\cart\index-15.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/en/cart/?undo_item=35e144bd64e70e8df3c89e6d4569ff76&_wpnonce=c09ca00ae4
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\cart\index-17.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/en/cart/?undo_item=3dffc666e9c911db759e71bf211fba8f&_wpnonce=c09ca00ae4
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\cart\index-18.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/en/cart/?undo_item=67ffa450f4a02591e4fc76b9c10442da&_wpnonce=c09ca00ae4
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\cart\index-19.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/en/cart/?undo_item=8d1145f387fcc4be4f6a761f18c5e477&_wpnonce=c09ca00ae4
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\cart\index-16.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/en/cart/?undo_item=a5bba44bdc2e6cbba0ac6bb8348e8f07&_wpnonce=c09ca00ae4
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\cart\index-20.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/en/checkout/
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\checkout\index.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/en/faq/
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\faq\index.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/en/product/cherries-cake/
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\product\cherries-cake\index-1.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/en/product/cherries-cake/?add-to-cart=35453
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\product\cherries-cake\index.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/en/product/cluster-cake/
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\product\cluster-cake\index-1.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/en/product/cluster-cake/?add-to-cart=35452
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\product\cluster-cake\index.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/en/product/heart-chocolate-cake/
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\product\heart-chocolate-cake\index-1.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/en/product/heart-chocolate-cake/?add-to-cart=35455
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\product\heart-chocolate-cake\index.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/en/product/honeycomb-orange-mango-2/
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\product\honeycomb-orange-mango-2\index-1.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/en/product/honeycomb-orange-mango-2/?add-to-cart=35458
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\product\honeycomb-orange-mango-2\index.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/en/product/mondriaan-chocolate-cake/
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\product\mondriaan-chocolate-cake\index-1.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/en/product/mondriaan-chocolate-cake/?add-to-cart=35457
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\product\mondriaan-chocolate-cake\index.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/en/product/origami-apple-cake/
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\product\origami-apple-cake\index-1.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/en/product/origami-apple-cake/?add-to-cart=35454
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\product\origami-apple-cake\index.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/en/product/rosebox-cake/
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\product\rosebox-cake\index-1.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/en/product/rosebox-cake/?add-to-cart=35459
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\product\rosebox-cake\index.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/en/product/triangles-lime-cake/
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\product\triangles-lime-cake\index-1.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/en/product/triangles-lime-cake/?add-to-cart=35456
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\product\triangles-lime-cake\index.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/en/terms-and-conditions/
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\terms-and-conditions\index.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/en/wp-json/
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\wp-json\index.htm
+Content Type: application/json
+
+Uri: https://thepastry.nl/en/wp-json/oembed/1.0/embed?url=https:%2F%2Fthepastry.nl%2Fen%2F
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\wp-json\oembed\1.0\embed
+Content Type: application/json
+
+Uri: https://thepastry.nl/en/wp-json/oembed/1.0/embed?url=https:%2F%2Fthepastry.nl%2Fen%2F&format=xml
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\wp-json\oembed\1.0\embed-1
+Content Type: text/xml
+
+Uri: https://thepastry.nl/en/wp-json/oembed/1.0/embed?url=https:%2F%2Fthepastry.nl%2Fen%2Fcart%2F
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\wp-json\oembed\1.0\embed-4
+Content Type: application/json
+
+Uri: https://thepastry.nl/en/wp-json/oembed/1.0/embed?url=https:%2F%2Fthepastry.nl%2Fen%2Fcart%2F&format=xml
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\wp-json\oembed\1.0\embed-5
+Content Type: text/xml
+
+Uri: https://thepastry.nl/en/wp-json/oembed/1.0/embed?url=https:%2F%2Fthepastry.nl%2Fen%2Fcheckout%2F
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\wp-json\oembed\1.0\embed-6
+Content Type: application/json
+
+Uri: https://thepastry.nl/en/wp-json/oembed/1.0/embed?url=https:%2F%2Fthepastry.nl%2Fen%2Fcheckout%2F&format=xml
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\wp-json\oembed\1.0\embed-7
+Content Type: text/xml
+
+Uri: https://thepastry.nl/en/wp-json/oembed/1.0/embed?url=https:%2F%2Fthepastry.nl%2Fen%2Ffaq%2F
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\wp-json\oembed\1.0\embed-2
+Content Type: application/json
+
+Uri: https://thepastry.nl/en/wp-json/oembed/1.0/embed?url=https:%2F%2Fthepastry.nl%2Fen%2Ffaq%2F&format=xml
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\wp-json\oembed\1.0\embed-3
+Content Type: text/xml
+
+Uri: https://thepastry.nl/en/wp-json/oembed/1.0/embed?url=https:%2F%2Fthepastry.nl%2Fen%2Fproduct%2Fcherries-cake%2F
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\wp-json\oembed\1.0\embed-20
+Content Type: application/json
+
+Uri: https://thepastry.nl/en/wp-json/oembed/1.0/embed?url=https:%2F%2Fthepastry.nl%2Fen%2Fproduct%2Fcherries-cake%2F&format=xml
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\wp-json\oembed\1.0\embed-21
+Content Type: text/xml
+
+Uri: https://thepastry.nl/en/wp-json/oembed/1.0/embed?url=https:%2F%2Fthepastry.nl%2Fen%2Fproduct%2Fcluster-cake%2F
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\wp-json\oembed\1.0\embed-22
+Content Type: application/json
+
+Uri: https://thepastry.nl/en/wp-json/oembed/1.0/embed?url=https:%2F%2Fthepastry.nl%2Fen%2Fproduct%2Fcluster-cake%2F&format=xml
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\wp-json\oembed\1.0\embed-23
+Content Type: text/xml
+
+Uri: https://thepastry.nl/en/wp-json/oembed/1.0/embed?url=https:%2F%2Fthepastry.nl%2Fen%2Fproduct%2Fheart-chocolate-cake%2F
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\wp-json\oembed\1.0\embed-16
+Content Type: application/json
+
+Uri: https://thepastry.nl/en/wp-json/oembed/1.0/embed?url=https:%2F%2Fthepastry.nl%2Fen%2Fproduct%2Fheart-chocolate-cake%2F&format=xml
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\wp-json\oembed\1.0\embed-17
+Content Type: text/xml
+
+Uri: https://thepastry.nl/en/wp-json/oembed/1.0/embed?url=https:%2F%2Fthepastry.nl%2Fen%2Fproduct%2Fhoneycomb-orange-mango-2%2F
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\wp-json\oembed\1.0\embed-8
+Content Type: application/json
+
+Uri: https://thepastry.nl/en/wp-json/oembed/1.0/embed?url=https:%2F%2Fthepastry.nl%2Fen%2Fproduct%2Fhoneycomb-orange-mango-2%2F&format=xml
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\wp-json\oembed\1.0\embed-9
+Content Type: text/xml
+
+Uri: https://thepastry.nl/en/wp-json/oembed/1.0/embed?url=https:%2F%2Fthepastry.nl%2Fen%2Fproduct%2Fmondriaan-chocolate-cake%2F
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\wp-json\oembed\1.0\embed-12
+Content Type: application/json
+
+Uri: https://thepastry.nl/en/wp-json/oembed/1.0/embed?url=https:%2F%2Fthepastry.nl%2Fen%2Fproduct%2Fmondriaan-chocolate-cake%2F&format=xml
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\wp-json\oembed\1.0\embed-13
+Content Type: text/xml
+
+Uri: https://thepastry.nl/en/wp-json/oembed/1.0/embed?url=https:%2F%2Fthepastry.nl%2Fen%2Fproduct%2Forigami-apple-cake%2F
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\wp-json\oembed\1.0\embed-18
+Content Type: application/json
+
+Uri: https://thepastry.nl/en/wp-json/oembed/1.0/embed?url=https:%2F%2Fthepastry.nl%2Fen%2Fproduct%2Forigami-apple-cake%2F&format=xml
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\wp-json\oembed\1.0\embed-19
+Content Type: text/xml
+
+Uri: https://thepastry.nl/en/wp-json/oembed/1.0/embed?url=https:%2F%2Fthepastry.nl%2Fen%2Fproduct%2Frosebox-cake%2F
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\wp-json\oembed\1.0\embed-10
+Content Type: application/json
+
+Uri: https://thepastry.nl/en/wp-json/oembed/1.0/embed?url=https:%2F%2Fthepastry.nl%2Fen%2Fproduct%2Frosebox-cake%2F&format=xml
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\wp-json\oembed\1.0\embed-11
+Content Type: text/xml
+
+Uri: https://thepastry.nl/en/wp-json/oembed/1.0/embed?url=https:%2F%2Fthepastry.nl%2Fen%2Fproduct%2Ftriangles-lime-cake%2F
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\wp-json\oembed\1.0\embed-14
+Content Type: application/json
+
+Uri: https://thepastry.nl/en/wp-json/oembed/1.0/embed?url=https:%2F%2Fthepastry.nl%2Fen%2Fproduct%2Ftriangles-lime-cake%2F&format=xml
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\wp-json\oembed\1.0\embed-15
+Content Type: text/xml
+
+Uri: https://thepastry.nl/en/wp-json/oembed/1.0/embed?url=https:%2F%2Fthepastry.nl%2Fen%2Fterms-and-conditions%2F
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\wp-json\oembed\1.0\embed-24
+Content Type: application/json
+
+Uri: https://thepastry.nl/en/wp-json/oembed/1.0/embed?url=https:%2F%2Fthepastry.nl%2Fen%2Fterms-and-conditions%2F&format=xml
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\wp-json\oembed\1.0\embed-25
+Content Type: text/xml
+
+Uri: https://thepastry.nl/en/wp-json/wp/v2/pages/278
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\wp-json\wp\v2\pages\278
+Content Type: application/json
+
+Uri: https://thepastry.nl/en/wp-json/wp/v2/pages/35426
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\wp-json\wp\v2\pages\35426
+Content Type: application/json
+
+Uri: https://thepastry.nl/en/wp-json/wp/v2/pages/35427
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\wp-json\wp\v2\pages\35427
+Content Type: application/json
+
+Uri: https://thepastry.nl/en/wp-json/wp/v2/pages/35463
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\wp-json\wp\v2\pages\35463
+Content Type: application/json
+
+Uri: https://thepastry.nl/en/wp-json/wp/v2/pages/35475
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\wp-json\wp\v2\pages\35475
+Content Type: application/json
+
+Uri: https://thepastry.nl/en/wp-json/wp/v2/product/35452
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\wp-json\wp\v2\product\35452
+Content Type: application/json
+
+Uri: https://thepastry.nl/en/wp-json/wp/v2/product/35453
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\wp-json\wp\v2\product\35453
+Content Type: application/json
+
+Uri: https://thepastry.nl/en/wp-json/wp/v2/product/35454
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\wp-json\wp\v2\product\35454
+Content Type: application/json
+
+Uri: https://thepastry.nl/en/wp-json/wp/v2/product/35455
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\wp-json\wp\v2\product\35455
+Content Type: application/json
+
+Uri: https://thepastry.nl/en/wp-json/wp/v2/product/35456
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\wp-json\wp\v2\product\35456
+Content Type: application/json
+
+Uri: https://thepastry.nl/en/wp-json/wp/v2/product/35457
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\wp-json\wp\v2\product\35457
+Content Type: application/json
+
+Uri: https://thepastry.nl/en/wp-json/wp/v2/product/35458
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\wp-json\wp\v2\product\35458
+Content Type: application/json
+
+Uri: https://thepastry.nl/en/wp-json/wp/v2/product/35459
+File Name: C:\Downloaded Web Sites\thepastry.nl\en\wp-json\wp\v2\product\35459
+Content Type: application/json
+
+Uri: https://thepastry.nl/faq/
+File Name: C:\Downloaded Web Sites\thepastry.nl\faq\index.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/product/cluster-cake-bessentaart-verjaardagstaart-taart-bestellen/
+File Name: C:\Downloaded Web Sites\thepastry.nl\product\cluster-cake-bessentaart-verjaardagstaart-taart-bestellen\index-2.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/product/cluster-cake-bessentaart-verjaardagstaart-taart-bestellen/?add-to-cart=35452
+File Name: C:\Downloaded Web Sites\thepastry.nl\product\cluster-cake-bessentaart-verjaardagstaart-taart-bestellen\index-1.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/product/cluster-cake-bessentaart-verjaardagstaart-taart-bestellen/?add-to-cart=67
+File Name: C:\Downloaded Web Sites\thepastry.nl\product\cluster-cake-bessentaart-verjaardagstaart-taart-bestellen\index.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/product/driehoeken-cake-limoentaart-verjaardagstaart-taart-bestellen/
+File Name: C:\Downloaded Web Sites\thepastry.nl\product\driehoeken-cake-limoentaart-verjaardagstaart-taart-bestellen\index-2.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/product/driehoeken-cake-limoentaart-verjaardagstaart-taart-bestellen/?add-to-cart=35456
+File Name: C:\Downloaded Web Sites\thepastry.nl\product\driehoeken-cake-limoentaart-verjaardagstaart-taart-bestellen\index-1.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/product/driehoeken-cake-limoentaart-verjaardagstaart-taart-bestellen/?add-to-cart=63
+File Name: C:\Downloaded Web Sites\thepastry.nl\product\driehoeken-cake-limoentaart-verjaardagstaart-taart-bestellen\index.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/product/hart-chocoladetaart/
+File Name: C:\Downloaded Web Sites\thepastry.nl\product\hart-chocoladetaart\index-2.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/product/hart-chocoladetaart/?add-to-cart=35455
+File Name: C:\Downloaded Web Sites\thepastry.nl\product\hart-chocoladetaart\index-1.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/product/hart-chocoladetaart/?add-to-cart=64
+File Name: C:\Downloaded Web Sites\thepastry.nl\product\hart-chocoladetaart\index.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/product/honingraat-cake-sinaasappel-mango-verjaardagstaart-taart-bestellen/
+File Name: C:\Downloaded Web Sites\thepastry.nl\product\honingraat-cake-sinaasappel-mango-verjaardagstaart-taart-bestellen\index-2.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/product/honingraat-cake-sinaasappel-mango-verjaardagstaart-taart-bestellen/?add-to-cart=35458
+File Name: C:\Downloaded Web Sites\thepastry.nl\product\honingraat-cake-sinaasappel-mango-verjaardagstaart-taart-bestellen\index-1.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/product/honingraat-cake-sinaasappel-mango-verjaardagstaart-taart-bestellen/?add-to-cart=41
+File Name: C:\Downloaded Web Sites\thepastry.nl\product\honingraat-cake-sinaasappel-mango-verjaardagstaart-taart-bestellen\index.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/product/kersentaart-cake-verjaardagstaart-taart-bestellen/
+File Name: C:\Downloaded Web Sites\thepastry.nl\product\kersentaart-cake-verjaardagstaart-taart-bestellen\index-2.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/product/kersentaart-cake-verjaardagstaart-taart-bestellen/?add-to-cart=35453
+File Name: C:\Downloaded Web Sites\thepastry.nl\product\kersentaart-cake-verjaardagstaart-taart-bestellen\index-1.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/product/kersentaart-cake-verjaardagstaart-taart-bestellen/?add-to-cart=66
+File Name: C:\Downloaded Web Sites\thepastry.nl\product\kersentaart-cake-verjaardagstaart-taart-bestellen\index.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/product/mondriaan-cake-chocoladetaart-verjaardagstaart-taart-bestellen/
+File Name: C:\Downloaded Web Sites\thepastry.nl\product\mondriaan-cake-chocoladetaart-verjaardagstaart-taart-bestellen\index-2.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/product/mondriaan-cake-chocoladetaart-verjaardagstaart-taart-bestellen/?add-to-cart=35457
+File Name: C:\Downloaded Web Sites\thepastry.nl\product\mondriaan-cake-chocoladetaart-verjaardagstaart-taart-bestellen\index-1.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/product/mondriaan-cake-chocoladetaart-verjaardagstaart-taart-bestellen/?add-to-cart=62
+File Name: C:\Downloaded Web Sites\thepastry.nl\product\mondriaan-cake-chocoladetaart-verjaardagstaart-taart-bestellen\index.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/product/origami-cake-appeltaart-verjaardagstaart-taart-bestellen/
+File Name: C:\Downloaded Web Sites\thepastry.nl\product\origami-cake-appeltaart-verjaardagstaart-taart-bestellen\index-2.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/product/origami-cake-appeltaart-verjaardagstaart-taart-bestellen/?add-to-cart=35454
+File Name: C:\Downloaded Web Sites\thepastry.nl\product\origami-cake-appeltaart-verjaardagstaart-taart-bestellen\index-1.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/product/origami-cake-appeltaart-verjaardagstaart-taart-bestellen/?add-to-cart=65
+File Name: C:\Downloaded Web Sites\thepastry.nl\product\origami-cake-appeltaart-verjaardagstaart-taart-bestellen\index.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/product/rozentaart-cake-frambozentaart-lycheetaart-verjaardagstaart-taart-bestellen/
+File Name: C:\Downloaded Web Sites\thepastry.nl\product\rozentaart-cake-frambozentaart-lycheetaart-verjaardagstaart-taart-bestellen\index-2.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/product/rozentaart-cake-frambozentaart-lycheetaart-verjaardagstaart-taart-bestellen/?add-to-cart=35459
+File Name: C:\Downloaded Web Sites\thepastry.nl\product\rozentaart-cake-frambozentaart-lycheetaart-verjaardagstaart-taart-bestellen\index-1.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/product/rozentaart-cake-frambozentaart-lycheetaart-verjaardagstaart-taart-bestellen/?add-to-cart=61
+File Name: C:\Downloaded Web Sites\thepastry.nl\product\rozentaart-cake-frambozentaart-lycheetaart-verjaardagstaart-taart-bestellen\index.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/terms-and-conditions-2/
+File Name: C:\Downloaded Web Sites\thepastry.nl\terms-and-conditions-2\index.htm
+Content Type: text/html
+
+Uri: https://thepastry.nl/wp-content/plugins/complianz-gdpr-premium/assets/css/cookieblocker.css?ver=1747383720
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\complianz-gdpr-premium\assets\css\cookieblocker.css
+Content Type: text/css
+
+Uri: https://thepastry.nl/wp-content/plugins/complianz-gdpr-premium/cookiebanner/js/complianz.js?ver=1747383720
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\complianz-gdpr-premium\cookiebanner\js\complianz.js
+Content Type: application/javascript
+
+Uri: https://thepastry.nl/wp-content/plugins/ewww-image-optimizer/includes/lazysizes-post.js?ver=813
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\ewww-image-optimizer\includes\lazysizes-post.js
+Content Type: application/javascript
+
+Uri: https://thepastry.nl/wp-content/plugins/ewww-image-optimizer/includes/lazysizes-pre.js?ver=813
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\ewww-image-optimizer\includes\lazysizes-pre.js
+Content Type: application/javascript
+
+Uri: https://thepastry.nl/wp-content/plugins/ewww-image-optimizer/includes/lazysizes.js?ver=813
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\ewww-image-optimizer\includes\lazysizes.js
+Content Type: application/javascript
+
+Uri: https://thepastry.nl/wp-content/plugins/ewww-image-optimizer/includes/ls.unveilhooks.js?ver=813
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\ewww-image-optimizer\includes\ls.unveilhooks.js
+Content Type: application/javascript
+
+Uri: https://thepastry.nl/wp-content/plugins/flexible-product-fields-pro/assets/css/new-front.css?ver=9
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\flexible-product-fields-pro\assets\css\new-front.css
+Content Type: text/css
+
+Uri: https://thepastry.nl/wp-content/plugins/flexible-product-fields-pro/assets/fonts/icons/icomoon.eot
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\flexible-product-fields-pro\assets\fonts\icons\icomoon.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://thepastry.nl/wp-content/plugins/flexible-product-fields-pro/assets/fonts/icons/icomoon.svg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\flexible-product-fields-pro\assets\fonts\icons\icomoon.svg
+Content Type: image/svg+xml
+
+Uri: https://thepastry.nl/wp-content/plugins/flexible-product-fields-pro/assets/fonts/icons/icomoon.ttf
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\flexible-product-fields-pro\assets\fonts\icons\icomoon.ttf
+Content Type: application/x-font-ttf
+
+Uri: https://thepastry.nl/wp-content/plugins/flexible-product-fields-pro/assets/fonts/icons/icomoon.woff
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\flexible-product-fields-pro\assets\fonts\icons\icomoon.woff
+Content Type: application/font-woff
+
+Uri: https://thepastry.nl/wp-content/plugins/flexible-product-fields-pro/assets/js/front.js?ver=9
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\flexible-product-fields-pro\assets\js\front.js
+Content Type: application/javascript
+
+Uri: https://thepastry.nl/wp-content/plugins/flexible-product-fields-pro/assets/js/new-front.js?ver=9
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\flexible-product-fields-pro\assets\js\new-front.js
+Content Type: application/javascript
+
+Uri: https://thepastry.nl/wp-content/plugins/flexible-product-fields/assets/css/front.css?ver=2.9.1.69
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\flexible-product-fields\assets\css\front.css
+Content Type: text/css
+
+Uri: https://thepastry.nl/wp-content/plugins/flexible-product-fields/assets/css/new-front.css?ver=2.9.1.69
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\flexible-product-fields\assets\css\new-front.css
+Content Type: text/css
+
+Uri: https://thepastry.nl/wp-content/plugins/flexible-product-fields/assets/fonts/icons/icomoon.eot
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\flexible-product-fields\assets\fonts\icons\icomoon.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://thepastry.nl/wp-content/plugins/flexible-product-fields/assets/fonts/icons/icomoon.svg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\flexible-product-fields\assets\fonts\icons\icomoon.svg
+Content Type: image/svg+xml
+
+Uri: https://thepastry.nl/wp-content/plugins/flexible-product-fields/assets/fonts/icons/icomoon.ttf
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\flexible-product-fields\assets\fonts\icons\icomoon.ttf
+Content Type: application/x-font-ttf
+
+Uri: https://thepastry.nl/wp-content/plugins/flexible-product-fields/assets/fonts/icons/icomoon.woff
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\flexible-product-fields\assets\fonts\icons\icomoon.woff
+Content Type: application/font-woff
+
+Uri: https://thepastry.nl/wp-content/plugins/flexible-product-fields/assets/js/fpf_product.js?ver=2.9.1.69
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\flexible-product-fields\assets\js\fpf_product.js
+Content Type: application/javascript
+
+Uri: https://thepastry.nl/wp-content/plugins/flexible-product-fields/assets/js/new-front.js?ver=2.9.1.69
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\flexible-product-fields\assets\js\new-front.js
+Content Type: application/javascript
+
+Uri: https://thepastry.nl/wp-content/plugins/flexible-shipping/assets/dist/css/free-shipping.css?ver=6.0.0.2
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\flexible-shipping\assets\dist\css\free-shipping.css
+Content Type: text/css
+
+Uri: https://thepastry.nl/wp-content/plugins/multisafepay/assets/public/css/multisafepay-public.css?ver=6.8.3
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\multisafepay\assets\public\css\multisafepay-public.css
+Content Type: text/css
+
+Uri: https://thepastry.nl/wp-content/plugins/multisafepay/assets/public/js/multisafepay-apple-pay.js?ver=6.8.3
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\multisafepay\assets\public\js\multisafepay-apple-pay.js
+Content Type: application/javascript
+
+Uri: https://thepastry.nl/wp-content/plugins/multisafepay/assets/public/js/multisafepay-common-wallets.js?ver=6.8.3
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\multisafepay\assets\public\js\multisafepay-common-wallets.js
+Content Type: application/javascript
+
+Uri: https://thepastry.nl/wp-content/plugins/multisafepay/assets/public/js/multisafepay-jquery-wallets.js?ver=6.8.3
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\multisafepay\assets\public\js\multisafepay-jquery-wallets.js
+Content Type: application/javascript
+
+Uri: https://thepastry.nl/wp-content/plugins/multisafepay/assets/public/js/multisafepay-payment-component.js?ver=6.8.3
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\multisafepay\assets\public\js\multisafepay-payment-component.js
+Content Type: application/javascript
+
+Uri: https://thepastry.nl/wp-content/plugins/multisafepay/assets/public/js/multisafepay-validator-wallets.js?ver=6.8.3
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\multisafepay\assets\public\js\multisafepay-validator-wallets.js
+Content Type: application/javascript
+
+Uri: https://thepastry.nl/wp-content/plugins/order-delivery-date/assets/css/datepicker.css?ver=12.3.0
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\order-delivery-date\assets\css\datepicker.css
+Content Type: text/css
+
+Uri: https://thepastry.nl/wp-content/plugins/order-delivery-date/assets/css/themes/dark-hive/images/ui-bg_flat_30_cccccc_40x100.png
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\order-delivery-date\assets\css\themes\dark-hive\images\ui-bg_flat_30_cccccc_40x100.png
+Content Type: image/png
+
+Uri: https://thepastry.nl/wp-content/plugins/order-delivery-date/assets/css/themes/dark-hive/images/ui-bg_flat_50_5c5c5c_40x100.png
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\order-delivery-date\assets\css\themes\dark-hive\images\ui-bg_flat_50_5c5c5c_40x100.png
+Content Type: image/png
+
+Uri: https://thepastry.nl/wp-content/plugins/order-delivery-date/assets/css/themes/dark-hive/images/ui-bg_glass_40_ffc73d_1x400.png
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\order-delivery-date\assets\css\themes\dark-hive\images\ui-bg_glass_40_ffc73d_1x400.png
+Content Type: image/png
+
+Uri: https://thepastry.nl/wp-content/plugins/order-delivery-date/assets/css/themes/dark-hive/images/ui-bg_highlight-hard_20_0972a5_1x100.png
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\order-delivery-date\assets\css\themes\dark-hive\images\ui-bg_highlight-hard_20_0972a5_1x100.png
+Content Type: image/png
+
+Uri: https://thepastry.nl/wp-content/plugins/order-delivery-date/assets/css/themes/dark-hive/images/ui-bg_highlight-soft_33_003147_1x100.png
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\order-delivery-date\assets\css\themes\dark-hive\images\ui-bg_highlight-soft_33_003147_1x100.png
+Content Type: image/png
+
+Uri: https://thepastry.nl/wp-content/plugins/order-delivery-date/assets/css/themes/dark-hive/images/ui-bg_highlight-soft_35_222222_1x100.png
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\order-delivery-date\assets\css\themes\dark-hive\images\ui-bg_highlight-soft_35_222222_1x100.png
+Content Type: image/png
+
+Uri: https://thepastry.nl/wp-content/plugins/order-delivery-date/assets/css/themes/dark-hive/images/ui-bg_highlight-soft_44_444444_1x100.png
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\order-delivery-date\assets\css\themes\dark-hive\images\ui-bg_highlight-soft_44_444444_1x100.png
+Content Type: image/png
+
+Uri: https://thepastry.nl/wp-content/plugins/order-delivery-date/assets/css/themes/dark-hive/images/ui-bg_highlight-soft_80_eeeeee_1x100.png
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\order-delivery-date\assets\css\themes\dark-hive\images\ui-bg_highlight-soft_80_eeeeee_1x100.png
+Content Type: image/png
+
+Uri: https://thepastry.nl/wp-content/plugins/order-delivery-date/assets/css/themes/dark-hive/images/ui-bg_loop_25_000000_21x21.png
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\order-delivery-date\assets\css\themes\dark-hive\images\ui-bg_loop_25_000000_21x21.png
+Content Type: image/png
+
+Uri: https://thepastry.nl/wp-content/plugins/order-delivery-date/assets/css/themes/dark-hive/images/ui-icons_222222_256x240.png
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\order-delivery-date\assets\css\themes\dark-hive\images\ui-icons_222222_256x240.png
+Content Type: image/png
+
+Uri: https://thepastry.nl/wp-content/plugins/order-delivery-date/assets/css/themes/dark-hive/images/ui-icons_4b8e0b_256x240.png
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\order-delivery-date\assets\css\themes\dark-hive\images\ui-icons_4b8e0b_256x240.png
+Content Type: image/png
+
+Uri: https://thepastry.nl/wp-content/plugins/order-delivery-date/assets/css/themes/dark-hive/images/ui-icons_a83300_256x240.png
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\order-delivery-date\assets\css\themes\dark-hive\images\ui-icons_a83300_256x240.png
+Content Type: image/png
+
+Uri: https://thepastry.nl/wp-content/plugins/order-delivery-date/assets/css/themes/dark-hive/images/ui-icons_cccccc_256x240.png
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\order-delivery-date\assets\css\themes\dark-hive\images\ui-icons_cccccc_256x240.png
+Content Type: image/png
+
+Uri: https://thepastry.nl/wp-content/plugins/order-delivery-date/assets/css/themes/dark-hive/images/ui-icons_ffffff_256x240.png
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\order-delivery-date\assets\css\themes\dark-hive\images\ui-icons_ffffff_256x240.png
+Content Type: image/png
+
+Uri: https://thepastry.nl/wp-content/plugins/order-delivery-date/assets/css/themes/dark-hive/jquery-ui.css?ver=12.3.0
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\order-delivery-date\assets\css\themes\dark-hive\jquery-ui.css
+Content Type: text/css
+
+Uri: https://thepastry.nl/wp-content/plugins/order-delivery-date/assets/js/i18n/jquery.ui.datepicker-en.js?ver=12.3.0
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\order-delivery-date\assets\js\i18n\jquery.ui.datepicker-en.js
+Content Type: application/javascript
+
+Uri: https://thepastry.nl/wp-content/plugins/order-delivery-date/assets/js/i18n/jquery.ui.datepicker-nl.js?ver=12.3.0
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\order-delivery-date\assets\js\i18n\jquery.ui.datepicker-nl.js
+Content Type: application/javascript
+
+Uri: https://thepastry.nl/wp-content/plugins/order-delivery-date/assets/js/initialize-datepicker.js?ver=12.3.0
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\order-delivery-date\assets\js\initialize-datepicker.js
+Content Type: application/javascript
+
+Uri: https://thepastry.nl/wp-content/plugins/order-delivery-date/assets/js/moment.min.js?ver=12.3.0
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\order-delivery-date\assets\js\moment.min.js
+Content Type: application/javascript
+
+Uri: https://thepastry.nl/wp-content/plugins/order-delivery-date/assets/js/tyche.js?ver=12.3.0
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\order-delivery-date\assets\js\tyche.js
+Content Type: application/javascript
+
+Uri: https://thepastry.nl/wp-content/plugins/order-delivery-date/build/style-index.css?ver=35387e6f0732933bfa8f
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\order-delivery-date\build\style-index.css
+Content Type: text/css
+
+Uri: https://thepastry.nl/wp-content/plugins/sitepress-multilingual-cms/res/flags/en.svg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\sitepress-multilingual-cms\res\flags\en.svg
+Content Type: image/svg+xml
+
+Uri: https://thepastry.nl/wp-content/plugins/sitepress-multilingual-cms/res/flags/nl.svg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\sitepress-multilingual-cms\res\flags\nl.svg
+Content Type: image/svg+xml
+
+Uri: https://thepastry.nl/wp-content/plugins/sitepress-multilingual-cms/res/js/cookies/language-cookie.js?ver=474000
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\sitepress-multilingual-cms\res\js\cookies\language-cookie.js
+Content Type: application/javascript
+
+Uri: https://thepastry.nl/wp-content/plugins/sitepress-multilingual-cms/templates/language-switchers/legacy-list-horizontal/style.min.css?ver=1
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\sitepress-multilingual-cms\templates\language-switchers\legacy-list-horizontal\style.min.css
+Content Type: text/css
+
+Uri: https://thepastry.nl/wp-content/plugins/sitepress-multilingual-cms/templates/language-switchers/menu-item/style.min.css?ver=1
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\sitepress-multilingual-cms\templates\language-switchers\menu-item\style.min.css
+Content Type: text/css
+
+Uri: https://thepastry.nl/wp-content/plugins/woo-checkout-field-editor-pro/public/assets/css/thwcfd-public.min.css?ver=2.1.3
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\woo-checkout-field-editor-pro\public\assets\css\thwcfd-public.min.css
+Content Type: text/css
+
+Uri: https://thepastry.nl/wp-content/plugins/woo-checkout-field-editor-pro/public/assets/js/thwcfd-public.min.js?ver=2.1.3
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\woo-checkout-field-editor-pro\public\assets\js\thwcfd-public.min.js
+Content Type: application/javascript
+
+Uri: https://thepastry.nl/wp-content/plugins/woocommerce-multilingual/res/js/cart_widget.js?ver=5.4.5
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\woocommerce-multilingual\res\js\cart_widget.js
+Content Type: application/javascript
+
+Uri: https://thepastry.nl/wp-content/plugins/woocommerce/assets/client/blocks/wc-blocks.css?ver=1746007730
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\woocommerce\assets\client\blocks\wc-blocks.css
+Content Type: text/css
+
+Uri: https://thepastry.nl/wp-content/plugins/woocommerce/assets/css/brands.css?ver=9.8.2
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\woocommerce\assets\css\brands.css
+Content Type: text/css
+
+Uri: https://thepastry.nl/wp-content/plugins/woocommerce/assets/css/photoswipe/default-skin/default-skin.min.css?ver=9.8.2
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\woocommerce\assets\css\photoswipe\default-skin\default-skin.min.css
+Content Type: text/css
+
+Uri: https://thepastry.nl/wp-content/plugins/woocommerce/assets/css/photoswipe/default-skin/default-skin.png
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\woocommerce\assets\css\photoswipe\default-skin\default-skin.png
+Content Type: image/png
+
+Uri: https://thepastry.nl/wp-content/plugins/woocommerce/assets/css/photoswipe/default-skin/default-skin.svg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\woocommerce\assets\css\photoswipe\default-skin\default-skin.svg
+Content Type: image/svg+xml
+
+Uri: https://thepastry.nl/wp-content/plugins/woocommerce/assets/css/photoswipe/default-skin/preloader.gif
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\woocommerce\assets\css\photoswipe\default-skin\preloader.gif
+Content Type: image/gif
+
+Uri: https://thepastry.nl/wp-content/plugins/woocommerce/assets/css/photoswipe/photoswipe.min.css?ver=9.8.2
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\woocommerce\assets\css\photoswipe\photoswipe.min.css
+Content Type: text/css
+
+Uri: https://thepastry.nl/wp-content/plugins/woocommerce/assets/css/select2.css?ver=9.8.2
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\woocommerce\assets\css\select2.css
+Content Type: text/css
+
+Uri: https://thepastry.nl/wp-content/plugins/woocommerce/assets/css/woocommerce-layout.css?ver=9.8.2
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\woocommerce\assets\css\woocommerce-layout.css
+Content Type: text/css
+
+Uri: https://thepastry.nl/wp-content/plugins/woocommerce/assets/css/woocommerce-smallscreen.css?ver=9.8.2
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\woocommerce\assets\css\woocommerce-smallscreen.css
+Content Type: text/css
+
+Uri: https://thepastry.nl/wp-content/plugins/woocommerce/assets/css/woocommerce.css?ver=9.8.2
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\woocommerce\assets\css\woocommerce.css
+Content Type: text/css
+
+Uri: https://thepastry.nl/wp-content/plugins/woocommerce/assets/fonts/WooCommerce.ttf
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\woocommerce\assets\fonts\WooCommerce.ttf
+Content Type: application/x-font-ttf
+
+Uri: https://thepastry.nl/wp-content/plugins/woocommerce/assets/fonts/WooCommerce.woff
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\woocommerce\assets\fonts\WooCommerce.woff
+Content Type: application/font-woff
+
+Uri: https://thepastry.nl/wp-content/plugins/woocommerce/assets/fonts/WooCommerce.woff2
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\woocommerce\assets\fonts\WooCommerce.woff2
+Content Type: application/font-woff2
+
+Uri: https://thepastry.nl/wp-content/plugins/woocommerce/assets/images/icons/credit-cards/amex.svg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\woocommerce\assets\images\icons\credit-cards\amex.svg
+Content Type: image/svg+xml
+
+Uri: https://thepastry.nl/wp-content/plugins/woocommerce/assets/images/icons/credit-cards/diners.svg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\woocommerce\assets\images\icons\credit-cards\diners.svg
+Content Type: image/svg+xml
+
+Uri: https://thepastry.nl/wp-content/plugins/woocommerce/assets/images/icons/credit-cards/discover.svg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\woocommerce\assets\images\icons\credit-cards\discover.svg
+Content Type: image/svg+xml
+
+Uri: https://thepastry.nl/wp-content/plugins/woocommerce/assets/images/icons/credit-cards/jcb.svg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\woocommerce\assets\images\icons\credit-cards\jcb.svg
+Content Type: image/svg+xml
+
+Uri: https://thepastry.nl/wp-content/plugins/woocommerce/assets/images/icons/credit-cards/laser.svg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\woocommerce\assets\images\icons\credit-cards\laser.svg
+Content Type: image/svg+xml
+
+Uri: https://thepastry.nl/wp-content/plugins/woocommerce/assets/images/icons/credit-cards/maestro.svg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\woocommerce\assets\images\icons\credit-cards\maestro.svg
+Content Type: image/svg+xml
+
+Uri: https://thepastry.nl/wp-content/plugins/woocommerce/assets/images/icons/credit-cards/mastercard.svg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\woocommerce\assets\images\icons\credit-cards\mastercard.svg
+Content Type: image/svg+xml
+
+Uri: https://thepastry.nl/wp-content/plugins/woocommerce/assets/images/icons/credit-cards/visa.svg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\woocommerce\assets\images\icons\credit-cards\visa.svg
+Content Type: image/svg+xml
+
+Uri: https://thepastry.nl/wp-content/plugins/woocommerce/assets/images/icons/loader.svg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\woocommerce\assets\images\icons\loader.svg
+Content Type: image/svg+xml
+
+Uri: https://thepastry.nl/wp-content/plugins/woocommerce/assets/js/accounting/accounting.js?ver=0.4.2
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\woocommerce\assets\js\accounting\accounting.js
+Content Type: application/javascript
+
+Uri: https://thepastry.nl/wp-content/plugins/woocommerce/assets/js/flexslider/jquery.flexslider.js?ver=2.7.2-wc.9.8.2
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\woocommerce\assets\js\flexslider\jquery.flexslider.js
+Content Type: application/javascript
+
+Uri: https://thepastry.nl/wp-content/plugins/woocommerce/assets/js/frontend/add-to-cart.js?ver=9.8.2
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\woocommerce\assets\js\frontend\add-to-cart.js
+Content Type: application/javascript
+
+Uri: https://thepastry.nl/wp-content/plugins/woocommerce/assets/js/frontend/address-i18n.js?ver=9.8.2
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\woocommerce\assets\js\frontend\address-i18n.js
+Content Type: application/javascript
+
+Uri: https://thepastry.nl/wp-content/plugins/woocommerce/assets/js/frontend/cart.js?ver=9.8.2
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\woocommerce\assets\js\frontend\cart.js
+Content Type: application/javascript
+
+Uri: https://thepastry.nl/wp-content/plugins/woocommerce/assets/js/frontend/checkout.js?ver=9.8.2
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\woocommerce\assets\js\frontend\checkout.js
+Content Type: application/javascript
+
+Uri: https://thepastry.nl/wp-content/plugins/woocommerce/assets/js/frontend/country-select.js?ver=9.8.2
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\woocommerce\assets\js\frontend\country-select.js
+Content Type: application/javascript
+
+Uri: https://thepastry.nl/wp-content/plugins/woocommerce/assets/js/frontend/order-attribution.js?ver=9.8.2
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\woocommerce\assets\js\frontend\order-attribution.js
+Content Type: application/javascript
+
+Uri: https://thepastry.nl/wp-content/plugins/woocommerce/assets/js/frontend/single-product.js?ver=9.8.2
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\woocommerce\assets\js\frontend\single-product.js
+Content Type: application/javascript
+
+Uri: https://thepastry.nl/wp-content/plugins/woocommerce/assets/js/frontend/woocommerce.js?ver=9.8.2
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\woocommerce\assets\js\frontend\woocommerce.js
+Content Type: application/javascript
+
+Uri: https://thepastry.nl/wp-content/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.js?ver=2.7.0-wc.9.8.2
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\woocommerce\assets\js\jquery-blockui\jquery.blockUI.js
+Content Type: application/javascript
+
+Uri: https://thepastry.nl/wp-content/plugins/woocommerce/assets/js/js-cookie/js.cookie.js?ver=2.1.4-wc.9.8.2
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\woocommerce\assets\js\js-cookie\js.cookie.js
+Content Type: application/javascript
+
+Uri: https://thepastry.nl/wp-content/plugins/woocommerce/assets/js/photoswipe/photoswipe-ui-default.js?ver=4.1.1-wc.9.8.2
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\woocommerce\assets\js\photoswipe\photoswipe-ui-default.js
+Content Type: application/javascript
+
+Uri: https://thepastry.nl/wp-content/plugins/woocommerce/assets/js/photoswipe/photoswipe.js?ver=4.1.1-wc.9.8.2
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\woocommerce\assets\js\photoswipe\photoswipe.js
+Content Type: application/javascript
+
+Uri: https://thepastry.nl/wp-content/plugins/woocommerce/assets/js/select2/select2.full.js?ver=4.0.3-wc.9.8.2
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\woocommerce\assets\js\select2\select2.full.js
+Content Type: application/javascript
+
+Uri: https://thepastry.nl/wp-content/plugins/woocommerce/assets/js/selectWoo/selectWoo.full.js?ver=1.0.9-wc.9.8.2
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\woocommerce\assets\js\selectWoo\selectWoo.full.js
+Content Type: application/javascript
+
+Uri: https://thepastry.nl/wp-content/plugins/woocommerce/assets/js/sourcebuster/sourcebuster.js?ver=9.8.2
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\woocommerce\assets\js\sourcebuster\sourcebuster.js
+Content Type: application/javascript
+
+Uri: https://thepastry.nl/wp-content/plugins/woocommerce/assets/js/zoom/jquery.zoom.js?ver=1.7.21-wc.9.8.2
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\woocommerce\assets\js\zoom\jquery.zoom.js
+Content Type: application/javascript
+
+Uri: https://thepastry.nl/wp-content/plugins/wooswipe/public/css/wooswipe.css?ver=3.0.1
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\wooswipe\public\css\wooswipe.css
+Content Type: text/css
+
+Uri: https://thepastry.nl/wp-content/plugins/wooswipe/public/js/wooswipe.js
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\wooswipe\public\js\wooswipe.js
+Content Type: application/javascript
+
+Uri: https://thepastry.nl/wp-content/plugins/wooswipe/public/pswp/default-skin/default-skin.css?ver=3.0.1
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\wooswipe\public\pswp\default-skin\default-skin.css
+Content Type: text/css
+
+Uri: https://thepastry.nl/wp-content/plugins/wooswipe/public/pswp/default-skin/default-skin.png
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\wooswipe\public\pswp\default-skin\default-skin.png
+Content Type: image/png
+
+Uri: https://thepastry.nl/wp-content/plugins/wooswipe/public/pswp/default-skin/default-skin.svg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\wooswipe\public\pswp\default-skin\default-skin.svg
+Content Type: image/svg+xml
+
+Uri: https://thepastry.nl/wp-content/plugins/wooswipe/public/pswp/default-skin/preloader.gif
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\wooswipe\public\pswp\default-skin\preloader.gif
+Content Type: image/gif
+
+Uri: https://thepastry.nl/wp-content/plugins/wooswipe/public/pswp/photoswipe-ui-default.min.js?ver=3.0.1
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\wooswipe\public\pswp\photoswipe-ui-default.min.js
+Content Type: application/javascript
+
+Uri: https://thepastry.nl/wp-content/plugins/wooswipe/public/pswp/photoswipe.css?ver=3.0.1
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\wooswipe\public\pswp\photoswipe.css
+Content Type: text/css
+
+Uri: https://thepastry.nl/wp-content/plugins/wooswipe/public/pswp/photoswipe.min.js?ver=3.0.1
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\wooswipe\public\pswp\photoswipe.min.js
+Content Type: application/javascript
+
+Uri: https://thepastry.nl/wp-content/plugins/wooswipe/public/slick/ajax-loader.gif
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\wooswipe\public\slick\ajax-loader.gif
+Content Type: image/gif
+
+Uri: https://thepastry.nl/wp-content/plugins/wooswipe/public/slick/fonts/slick.eot
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\wooswipe\public\slick\fonts\slick.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://thepastry.nl/wp-content/plugins/wooswipe/public/slick/fonts/slick.eot?
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\wooswipe\public\slick\fonts\slick-1.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://thepastry.nl/wp-content/plugins/wooswipe/public/slick/fonts/slick.svg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\wooswipe\public\slick\fonts\slick.svg
+Content Type: image/svg+xml
+
+Uri: https://thepastry.nl/wp-content/plugins/wooswipe/public/slick/fonts/slick.ttf
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\wooswipe\public\slick\fonts\slick.ttf
+Content Type: application/x-font-ttf
+
+Uri: https://thepastry.nl/wp-content/plugins/wooswipe/public/slick/fonts/slick.woff
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\wooswipe\public\slick\fonts\slick.woff
+Content Type: application/font-woff
+
+Uri: https://thepastry.nl/wp-content/plugins/wooswipe/public/slick/slick-theme.css?ver=3.0.1
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\wooswipe\public\slick\slick-theme.css
+Content Type: text/css
+
+Uri: https://thepastry.nl/wp-content/plugins/wooswipe/public/slick/slick.css?ver=3.0.1
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\wooswipe\public\slick\slick.css
+Content Type: text/css
+
+Uri: https://thepastry.nl/wp-content/plugins/wooswipe/public/slick/slick.min.js?ver=3.0.1
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\plugins\wooswipe\public\slick\slick.min.js
+Content Type: application/javascript
+
+Uri: https://thepastry.nl/wp-content/themes/THEPASTRY/assets/img/cart.svg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\themes\THEPASTRY\assets\img\cart.svg
+Content Type: image/svg+xml
+
+Uri: https://thepastry.nl/wp-content/themes/THEPASTRY_2022/assets/css/fix.css?ver=2babf931754a4730e3863f60702b1d82
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\themes\THEPASTRY_2022\assets\css\fix.css
+Content Type: text/css
+
+Uri: https://thepastry.nl/wp-content/themes/THEPASTRY_2022/assets/css/libs.min.css?ver=2babf931754a4730e3863f60702b1d82
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\themes\THEPASTRY_2022\assets\css\libs.min.css
+Content Type: text/css
+
+Uri: https://thepastry.nl/wp-content/themes/THEPASTRY_2022/assets/css/main.css?ver=2babf931754a4730e3863f60702b1d82
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\themes\THEPASTRY_2022\assets\css\main.css
+Content Type: text/css
+
+Uri: https://thepastry.nl/wp-content/themes/THEPASTRY_2022/assets/css/media.css?ver=2babf931754a4730e3863f60702b1d82
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\themes\THEPASTRY_2022\assets\css\media.css
+Content Type: text/css
+
+Uri: https://thepastry.nl/wp-content/themes/THEPASTRY_2022/assets/fonts/Gilroy-Bold.eot?
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\themes\THEPASTRY_2022\assets\fonts\Gilroy-Bold.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://thepastry.nl/wp-content/themes/THEPASTRY_2022/assets/fonts/Gilroy-Bold.svg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\themes\THEPASTRY_2022\assets\fonts\Gilroy-Bold.svg
+Content Type: image/svg+xml
+
+Uri: https://thepastry.nl/wp-content/themes/THEPASTRY_2022/assets/fonts/Gilroy-Bold.ttf
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\themes\THEPASTRY_2022\assets\fonts\Gilroy-Bold.ttf
+Content Type: application/x-font-ttf
+
+Uri: https://thepastry.nl/wp-content/themes/THEPASTRY_2022/assets/fonts/Gilroy-Bold.woff
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\themes\THEPASTRY_2022\assets\fonts\Gilroy-Bold.woff
+Content Type: application/font-woff
+
+Uri: https://thepastry.nl/wp-content/themes/THEPASTRY_2022/assets/fonts/Gilroy-ExtraBold.eot?
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\themes\THEPASTRY_2022\assets\fonts\Gilroy-ExtraBold.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://thepastry.nl/wp-content/themes/THEPASTRY_2022/assets/fonts/Gilroy-ExtraBold.svg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\themes\THEPASTRY_2022\assets\fonts\Gilroy-ExtraBold.svg
+Content Type: image/svg+xml
+
+Uri: https://thepastry.nl/wp-content/themes/THEPASTRY_2022/assets/fonts/Gilroy-ExtraBold.ttf
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\themes\THEPASTRY_2022\assets\fonts\Gilroy-ExtraBold.ttf
+Content Type: application/x-font-ttf
+
+Uri: https://thepastry.nl/wp-content/themes/THEPASTRY_2022/assets/fonts/Gilroy-ExtraBold.woff
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\themes\THEPASTRY_2022\assets\fonts\Gilroy-ExtraBold.woff
+Content Type: application/font-woff
+
+Uri: https://thepastry.nl/wp-content/themes/THEPASTRY_2022/assets/fonts/Gilroy-Medium.eot?
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\themes\THEPASTRY_2022\assets\fonts\Gilroy-Medium.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://thepastry.nl/wp-content/themes/THEPASTRY_2022/assets/fonts/Gilroy-Medium.svg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\themes\THEPASTRY_2022\assets\fonts\Gilroy-Medium.svg
+Content Type: image/svg+xml
+
+Uri: https://thepastry.nl/wp-content/themes/THEPASTRY_2022/assets/fonts/Gilroy-Medium.ttf
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\themes\THEPASTRY_2022\assets\fonts\Gilroy-Medium.ttf
+Content Type: application/x-font-ttf
+
+Uri: https://thepastry.nl/wp-content/themes/THEPASTRY_2022/assets/fonts/Gilroy-Medium.woff
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\themes\THEPASTRY_2022\assets\fonts\Gilroy-Medium.woff
+Content Type: application/font-woff
+
+Uri: https://thepastry.nl/wp-content/themes/THEPASTRY_2022/assets/fonts/Gilroy-Regular.eot?
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\themes\THEPASTRY_2022\assets\fonts\Gilroy-Regular.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://thepastry.nl/wp-content/themes/THEPASTRY_2022/assets/fonts/Gilroy-Regular.svg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\themes\THEPASTRY_2022\assets\fonts\Gilroy-Regular.svg
+Content Type: image/svg+xml
+
+Uri: https://thepastry.nl/wp-content/themes/THEPASTRY_2022/assets/fonts/Gilroy-Regular.ttf
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\themes\THEPASTRY_2022\assets\fonts\Gilroy-Regular.ttf
+Content Type: application/x-font-ttf
+
+Uri: https://thepastry.nl/wp-content/themes/THEPASTRY_2022/assets/fonts/Gilroy-Regular.woff
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\themes\THEPASTRY_2022\assets\fonts\Gilroy-Regular.woff
+Content Type: application/font-woff
+
+Uri: https://thepastry.nl/wp-content/themes/THEPASTRY_2022/assets/fonts/Gilroy-SemiBold.eot?
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\themes\THEPASTRY_2022\assets\fonts\Gilroy-SemiBold.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://thepastry.nl/wp-content/themes/THEPASTRY_2022/assets/fonts/Gilroy-SemiBold.svg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\themes\THEPASTRY_2022\assets\fonts\Gilroy-SemiBold.svg
+Content Type: image/svg+xml
+
+Uri: https://thepastry.nl/wp-content/themes/THEPASTRY_2022/assets/fonts/Gilroy-SemiBold.ttf
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\themes\THEPASTRY_2022\assets\fonts\Gilroy-SemiBold.ttf
+Content Type: application/x-font-ttf
+
+Uri: https://thepastry.nl/wp-content/themes/THEPASTRY_2022/assets/fonts/Gilroy-SemiBold.woff
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\themes\THEPASTRY_2022\assets\fonts\Gilroy-SemiBold.woff
+Content Type: application/font-woff
+
+Uri: https://thepastry.nl/wp-content/themes/THEPASTRY_2022/assets/fonts/Gilroy-UltraLight.eot?
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\themes\THEPASTRY_2022\assets\fonts\Gilroy-UltraLight.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://thepastry.nl/wp-content/themes/THEPASTRY_2022/assets/fonts/Gilroy-UltraLight.svg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\themes\THEPASTRY_2022\assets\fonts\Gilroy-UltraLight.svg
+Content Type: image/svg+xml
+
+Uri: https://thepastry.nl/wp-content/themes/THEPASTRY_2022/assets/fonts/Gilroy-UltraLight.ttf
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\themes\THEPASTRY_2022\assets\fonts\Gilroy-UltraLight.ttf
+Content Type: application/x-font-ttf
+
+Uri: https://thepastry.nl/wp-content/themes/THEPASTRY_2022/assets/fonts/Gilroy-UltraLight.woff
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\themes\THEPASTRY_2022\assets\fonts\Gilroy-UltraLight.woff
+Content Type: application/font-woff
+
+Uri: https://thepastry.nl/wp-content/themes/THEPASTRY_2022/assets/img/arrow-bot.png
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\themes\THEPASTRY_2022\assets\img\arrow-bot.png
+Content Type: image/png
+
+Uri: https://thepastry.nl/wp-content/themes/THEPASTRY_2022/assets/img/arrow-left.png
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\themes\THEPASTRY_2022\assets\img\arrow-left.png
+Content Type: image/png
+
+Uri: https://thepastry.nl/wp-content/themes/THEPASTRY_2022/assets/img/arrow-up.png
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\themes\THEPASTRY_2022\assets\img\arrow-up.png
+Content Type: image/png
+
+Uri: https://thepastry.nl/wp-content/themes/THEPASTRY_2022/assets/img/bg_section_left.jpg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\themes\THEPASTRY_2022\assets\img\bg_section_left.jpg
+Content Type: image/jpeg
+
+Uri: https://thepastry.nl/wp-content/themes/THEPASTRY_2022/assets/img/cart.svg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\themes\THEPASTRY_2022\assets\img\cart.svg
+Content Type: image/svg+xml
+
+Uri: https://thepastry.nl/wp-content/themes/THEPASTRY_2022/assets/js/common.js?ver=1.2
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\themes\THEPASTRY_2022\assets\js\common.js
+Content Type: application/javascript
+
+Uri: https://thepastry.nl/wp-content/themes/THEPASTRY_2022/assets/js/fix.js?ver=5.51
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\themes\THEPASTRY_2022\assets\js\fix.js
+Content Type: application/javascript
+
+Uri: https://thepastry.nl/wp-content/themes/THEPASTRY_2022/assets/js/libs.min.js?ver=1.0
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\themes\THEPASTRY_2022\assets\js\libs.min.js
+Content Type: application/javascript
+
+Uri: https://thepastry.nl/wp-content/themes/THEPASTRY_2022/style.css?ver=2babf931754a4730e3863f60702b1d82
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\themes\THEPASTRY_2022\style.css
+Content Type: text/css
+
+Uri: https://thepastry.nl/wp-content/uploads/2020/02/1-Honeycomb-BG-Replacement-e1584230876225.png
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\uploads\2020\02\1-Honeycomb-BG-Replacement-e1584230876225.png
+Content Type: image/png
+
+Uri: https://thepastry.nl/wp-content/uploads/2020/02/2-Rosebox-e1584135620427.png
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\uploads\2020\02\2-Rosebox-e1584135620427.png
+Content Type: image/png
+
+Uri: https://thepastry.nl/wp-content/uploads/2020/02/3-Triangle-e1584233936802.png
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\uploads\2020\02\3-Triangle-e1584233936802.png
+Content Type: image/png
+
+Uri: https://thepastry.nl/wp-content/uploads/2020/02/4-Cherries-e1584233761801.png
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\uploads\2020\02\4-Cherries-e1584233761801.png
+Content Type: image/png
+
+Uri: https://thepastry.nl/wp-content/uploads/2020/02/6-Origami-e1584233448715.png
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\uploads\2020\02\6-Origami-e1584233448715.png
+Content Type: image/png
+
+Uri: https://thepastry.nl/wp-content/uploads/2020/02/7-Mondriaan.png
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\uploads\2020\02\7-Mondriaan.png
+Content Type: image/png
+
+Uri: https://thepastry.nl/wp-content/uploads/2020/02/8-Heart-e1584233121909.png
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\uploads\2020\02\8-Heart-e1584233121909.png
+Content Type: image/png
+
+Uri: https://thepastry.nl/wp-content/uploads/2020/02/bg_section_left.jpg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\uploads\2020\02\bg_section_left.jpg
+Content Type: image/jpeg
+
+Uri: https://thepastry.nl/wp-content/uploads/2020/02/cluster-cake-bessentaart-verjaardagstaart-taart-bestellen-2.jpeg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\uploads\2020\02\cluster-cake-bessentaart-verjaardagstaart-taart-bestellen-2.jpeg
+Content Type: image/jpeg
+
+Uri: https://thepastry.nl/wp-content/uploads/2020/02/cluster-cake-bessentaart-verjaardagstaart-taart-bestellen-3.jpeg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\uploads\2020\02\cluster-cake-bessentaart-verjaardagstaart-taart-bestellen-3.jpeg
+Content Type: image/jpeg
+
+Uri: https://thepastry.nl/wp-content/uploads/2020/02/driehoeken-cake-limoentaart-verjaardagstaart-taart-bestellen-1.jpeg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\uploads\2020\02\driehoeken-cake-limoentaart-verjaardagstaart-taart-bestellen-1.jpeg
+Content Type: image/jpeg
+
+Uri: https://thepastry.nl/wp-content/uploads/2020/02/driehoeken-cake-limoentaart-verjaardagstaart-taart-bestellen-2.jpeg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\uploads\2020\02\driehoeken-cake-limoentaart-verjaardagstaart-taart-bestellen-2.jpeg
+Content Type: image/jpeg
+
+Uri: https://thepastry.nl/wp-content/uploads/2020/02/driehoeken-cake-limoentaart-verjaardagstaart-taart-bestellen-3.jpeg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\uploads\2020\02\driehoeken-cake-limoentaart-verjaardagstaart-taart-bestellen-3.jpeg
+Content Type: image/jpeg
+
+Uri: https://thepastry.nl/wp-content/uploads/2020/02/face.svg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\uploads\2020\02\face.svg
+Content Type: image/svg+xml
+
+Uri: https://thepastry.nl/wp-content/uploads/2020/02/favicon.png
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\uploads\2020\02\favicon.png
+Content Type: image/png
+
+Uri: https://thepastry.nl/wp-content/uploads/2020/02/hart-chocoladetaart-bovenaanzicht-thepastrynl-m.jpg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\uploads\2020\02\hart-chocoladetaart-bovenaanzicht-thepastrynl-m.jpg
+Content Type: image/jpeg
+
+Uri: https://thepastry.nl/wp-content/uploads/2020/02/hart-chocoladetaart-doorsnede-thepastrynl-m.jpg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\uploads\2020\02\hart-chocoladetaart-doorsnede-thepastrynl-m.jpg
+Content Type: image/jpeg
+
+Uri: https://thepastry.nl/wp-content/uploads/2020/02/hart-chocoladetaart-thepastrynl-m.jpg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\uploads\2020\02\hart-chocoladetaart-thepastrynl-m.jpg
+Content Type: image/jpeg
+
+Uri: https://thepastry.nl/wp-content/uploads/2020/02/Heart-chocolate-cake-cut-thepastrynl-m.jpg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\uploads\2020\02\Heart-chocolate-cake-cut-thepastrynl-m.jpg
+Content Type: image/jpeg
+
+Uri: https://thepastry.nl/wp-content/uploads/2020/02/Heart-chocolate-cake-thepastrynl-m.jpg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\uploads\2020\02\Heart-chocolate-cake-thepastrynl-m.jpg
+Content Type: image/jpeg
+
+Uri: https://thepastry.nl/wp-content/uploads/2020/02/Heart-chocolate-cake-topview-thepastrynl-m.jpg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\uploads\2020\02\Heart-chocolate-cake-topview-thepastrynl-m.jpg
+Content Type: image/jpeg
+
+Uri: https://thepastry.nl/wp-content/uploads/2020/02/honeycomb-carrotcake-cut-thepastrynl-m.jpg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\uploads\2020\02\honeycomb-carrotcake-cut-thepastrynl-m.jpg
+Content Type: image/jpeg
+
+Uri: https://thepastry.nl/wp-content/uploads/2020/02/honeycomb-carrotcake-sideview-thepastrynl-m.jpg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\uploads\2020\02\honeycomb-carrotcake-sideview-thepastrynl-m.jpg
+Content Type: image/jpeg
+
+Uri: https://thepastry.nl/wp-content/uploads/2020/02/honeycomb-carrotcake-thepastrynl-m.jpg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\uploads\2020\02\honeycomb-carrotcake-thepastrynl-m.jpg
+Content Type: image/jpeg
+
+Uri: https://thepastry.nl/wp-content/uploads/2020/02/honeycomb-carrotcake-topview-thepastrynl-m.jpg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\uploads\2020\02\honeycomb-carrotcake-topview-thepastrynl-m.jpg
+Content Type: image/jpeg
+
+Uri: https://thepastry.nl/wp-content/uploads/2020/02/honingraat-worteltaart-bovenaanzicht-thepastrynl-m.jpg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\uploads\2020\02\honingraat-worteltaart-bovenaanzicht-thepastrynl-m.jpg
+Content Type: image/jpeg
+
+Uri: https://thepastry.nl/wp-content/uploads/2020/02/honingraat-worteltaart-doorsnede-thepastrynl-m.jpg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\uploads\2020\02\honingraat-worteltaart-doorsnede-thepastrynl-m.jpg
+Content Type: image/jpeg
+
+Uri: https://thepastry.nl/wp-content/uploads/2020/02/honingraat-worteltaart-thepastrynl-m.jpg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\uploads\2020\02\honingraat-worteltaart-thepastrynl-m.jpg
+Content Type: image/jpeg
+
+Uri: https://thepastry.nl/wp-content/uploads/2020/02/honingraat-worteltaart-zijkant-thepastrynl-m.jpg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\uploads\2020\02\honingraat-worteltaart-zijkant-thepastrynl-m.jpg
+Content Type: image/jpeg
+
+Uri: https://thepastry.nl/wp-content/uploads/2020/02/inst.svg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\uploads\2020\02\inst.svg
+Content Type: image/svg+xml
+
+Uri: https://thepastry.nl/wp-content/uploads/2020/02/kersentaart-cake-verjaardagstaart-taart-bestellen-1.jpeg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\uploads\2020\02\kersentaart-cake-verjaardagstaart-taart-bestellen-1.jpeg
+Content Type: image/jpeg
+
+Uri: https://thepastry.nl/wp-content/uploads/2020/02/kersentaart-cake-verjaardagstaart-taart-bestellen-2.jpeg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\uploads\2020\02\kersentaart-cake-verjaardagstaart-taart-bestellen-2.jpeg
+Content Type: image/jpeg
+
+Uri: https://thepastry.nl/wp-content/uploads/2020/02/kersentaart-cake-verjaardagstaart-taart-bestellen-3.jpeg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\uploads\2020\02\kersentaart-cake-verjaardagstaart-taart-bestellen-3.jpeg
+Content Type: image/jpeg
+
+Uri: https://thepastry.nl/wp-content/uploads/2020/02/kersentaart-cake-verjaardagstaart-taart-bestellen-4.jpeg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\uploads\2020\02\kersentaart-cake-verjaardagstaart-taart-bestellen-4.jpeg
+Content Type: image/jpeg
+
+Uri: https://thepastry.nl/wp-content/uploads/2020/02/logo_1.svg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\uploads\2020\02\logo_1.svg
+Content Type: image/svg+xml
+
+Uri: https://thepastry.nl/wp-content/uploads/2020/02/logo_2.svg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\uploads\2020\02\logo_2.svg
+Content Type: image/svg+xml
+
+Uri: https://thepastry.nl/wp-content/uploads/2020/02/logo_big-e1584268311944.png
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\uploads\2020\02\logo_big-e1584268311944.png
+Content Type: image/png
+
+Uri: https://thepastry.nl/wp-content/uploads/2020/02/logo_big.svg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\uploads\2020\02\logo_big.svg
+Content Type: image/svg+xml
+
+Uri: https://thepastry.nl/wp-content/uploads/2020/02/Mobile-Cluster-side.jpg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\uploads\2020\02\Mobile-Cluster-side.jpg
+Content Type: image/jpeg
+
+Uri: https://thepastry.nl/wp-content/uploads/2020/02/Mobile-Origami-side.jpg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\uploads\2020\02\Mobile-Origami-side.jpg
+Content Type: image/jpeg
+
+Uri: https://thepastry.nl/wp-content/uploads/2020/02/Mobile-Rosebox-side.jpg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\uploads\2020\02\Mobile-Rosebox-side.jpg
+Content Type: image/jpeg
+
+Uri: https://thepastry.nl/wp-content/uploads/2020/02/Mobile-Triangles-side.jpg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\uploads\2020\02\Mobile-Triangles-side.jpg
+Content Type: image/jpeg
+
+Uri: https://thepastry.nl/wp-content/uploads/2020/02/mobile_cluster-cake-bessentaart-verjaardagstaart.jpeg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\uploads\2020\02\mobile_cluster-cake-bessentaart-verjaardagstaart.jpeg
+Content Type: image/jpeg
+
+Uri: https://thepastry.nl/wp-content/uploads/2020/02/mondriaan-cake-chocoladetaart-1.jpeg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\uploads\2020\02\mondriaan-cake-chocoladetaart-1.jpeg
+Content Type: image/jpeg
+
+Uri: https://thepastry.nl/wp-content/uploads/2020/02/mondriaan-cake-chocoladetaart-3.jpeg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\uploads\2020\02\mondriaan-cake-chocoladetaart-3.jpeg
+Content Type: image/jpeg
+
+Uri: https://thepastry.nl/wp-content/uploads/2020/02/mondriaan-cake-chocoladetaart-mobile-2.jpeg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\uploads\2020\02\mondriaan-cake-chocoladetaart-mobile-2.jpeg
+Content Type: image/jpeg
+
+Uri: https://thepastry.nl/wp-content/uploads/2020/02/origami-cake-appeltaart-verjaardagstaart-taart-bestellen-1.jpeg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\uploads\2020\02\origami-cake-appeltaart-verjaardagstaart-taart-bestellen-1.jpeg
+Content Type: image/jpeg
+
+Uri: https://thepastry.nl/wp-content/uploads/2020/02/origami-cake-appeltaart-verjaardagstaart-taart-bestellen-2.jpeg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\uploads\2020\02\origami-cake-appeltaart-verjaardagstaart-taart-bestellen-2.jpeg
+Content Type: image/jpeg
+
+Uri: https://thepastry.nl/wp-content/uploads/2020/02/origami-cake-appeltaart-verjaardagstaart-taart-bestellen-3.jpeg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\uploads\2020\02\origami-cake-appeltaart-verjaardagstaart-taart-bestellen-3.jpeg
+Content Type: image/jpeg
+
+Uri: https://thepastry.nl/wp-content/uploads/2020/02/rozentaart-cake-frambozentaart-2.jpeg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\uploads\2020\02\rozentaart-cake-frambozentaart-2.jpeg
+Content Type: image/jpeg
+
+Uri: https://thepastry.nl/wp-content/uploads/2020/02/rozentaart-cake-frambozentaart-lycheetaart-1.jpeg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\uploads\2020\02\rozentaart-cake-frambozentaart-lycheetaart-1.jpeg
+Content Type: image/jpeg
+
+Uri: https://thepastry.nl/wp-content/uploads/2020/02/rozentaart-cake-frambozentaart-lycheetaart-3.jpeg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\uploads\2020\02\rozentaart-cake-frambozentaart-lycheetaart-3.jpeg
+Content Type: image/jpeg
+
+Uri: https://thepastry.nl/wp-content/uploads/2020/04/8xCAKES-HOR-_0378_basis-1_lichter-kopie-2-scaled.jpg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\uploads\2020\04\8xCAKES-HOR-_0378_basis-1_lichter-kopie-2-scaled.jpg
+Content Type: image/jpeg
+
+Uri: https://thepastry.nl/wp-content/uploads/2020/04/final-dark-2-2-scaled.jpg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\uploads\2020\04\final-dark-2-2-scaled.jpg
+Content Type: image/jpeg
+
+Uri: https://thepastry.nl/wp-content/uploads/2022/11/8-cakes-vert-6-mobile-FINAL-scaled-1.jpeg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\uploads\2022\11\8-cakes-vert-6-mobile-FINAL-scaled-1.jpeg
+Content Type: image/jpeg
+
+Uri: https://thepastry.nl/wp-content/uploads/2022/11/about-origami-mobile-2.png
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\uploads\2022\11\about-origami-mobile-2.png
+Content Type: image/png
+
+Uri: https://thepastry.nl/wp-content/uploads/2022/11/the_pastry_1-to-cut-version-2-1536x515.png
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\uploads\2022\11\the_pastry_1-to-cut-version-2-1536x515.png
+Content Type: image/png
+
+Uri: https://thepastry.nl/wp-content/uploads/2022/11/the_pastry_1-to-cut-version-2-2048x687.png
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\uploads\2022\11\the_pastry_1-to-cut-version-2-2048x687.png
+Content Type: image/png
+
+Uri: https://thepastry.nl/wp-content/uploads/2022/11/the_pastry_1-to-cut-version-2-600x201.png
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\uploads\2022\11\the_pastry_1-to-cut-version-2-600x201.png
+Content Type: image/png
+
+Uri: https://thepastry.nl/wp-content/uploads/2022/11/the_pastry_1-to-cut-version-2-768x257.png
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\uploads\2022\11\the_pastry_1-to-cut-version-2-768x257.png
+Content Type: image/png
+
+Uri: https://thepastry.nl/wp-content/uploads/2022/11/the_pastry_1-to-cut-version-2.png
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\uploads\2022\11\the_pastry_1-to-cut-version-2.png
+Content Type: image/png
+
+Uri: https://thepastry.nl/wp-content/uploads/2025/06/the_pastry_logo.webp
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-content\uploads\2025\06\the_pastry_logo.webp
+Content Type: image/webp
+
+Uri: https://thepastry.nl/wp-includes/css/dashicons.css?ver=2babf931754a4730e3863f60702b1d82
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-includes\css\dashicons.css
+Content Type: text/css
+
+Uri: https://thepastry.nl/wp-includes/css/dist/block-library/style.css?ver=2babf931754a4730e3863f60702b1d82
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-includes\css\dist\block-library\style.css
+Content Type: text/css
+
+Uri: https://thepastry.nl/wp-includes/fonts/dashicons.eot?99ac726223c749443b642ce33df8b800
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-includes\fonts\dashicons.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://thepastry.nl/wp-includes/fonts/dashicons.ttf?99ac726223c749443b642ce33df8b800
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-includes\fonts\dashicons.ttf
+Content Type: application/x-font-ttf
+
+Uri: https://thepastry.nl/wp-includes/js/dist/hooks.js?ver=be67dc331e61e06d52fa
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-includes\js\dist\hooks.js
+Content Type: application/javascript
+
+Uri: https://thepastry.nl/wp-includes/js/dist/i18n.js?ver=5edc734adb78e0d7d00e
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-includes\js\dist\i18n.js
+Content Type: application/javascript
+
+Uri: https://thepastry.nl/wp-includes/js/jquery/jquery-migrate.js?ver=3.4.1
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-includes\js\jquery\jquery-migrate.js
+Content Type: application/javascript
+
+Uri: https://thepastry.nl/wp-includes/js/jquery/jquery.js?ver=3.7.1
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-includes\js\jquery\jquery.js
+Content Type: application/javascript
+
+Uri: https://thepastry.nl/wp-includes/js/jquery/ui/core.js?ver=1.13.3
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-includes\js\jquery\ui\core.js
+Content Type: application/javascript
+
+Uri: https://thepastry.nl/wp-includes/js/jquery/ui/datepicker.js?ver=1.13.3
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-includes\js\jquery\ui\datepicker.js
+Content Type: application/javascript
+
+Uri: https://thepastry.nl/wp-json/
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-json\index.htm
+Content Type: application/json
+
+Uri: https://thepastry.nl/wp-json/oembed/1.0/embed?url=https:%2F%2Fthepastry.nl%2F
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-json\oembed\1.0\embed
+Content Type: application/json
+
+Uri: https://thepastry.nl/wp-json/oembed/1.0/embed?url=https:%2F%2Fthepastry.nl%2F&format=xml
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-json\oembed\1.0\embed-1
+Content Type: text/xml
+
+Uri: https://thepastry.nl/wp-json/oembed/1.0/embed?url=https:%2F%2Fthepastry.nl%2Fcart%2F
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-json\oembed\1.0\embed-4
+Content Type: application/json
+
+Uri: https://thepastry.nl/wp-json/oembed/1.0/embed?url=https:%2F%2Fthepastry.nl%2Fcart%2F&format=xml
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-json\oembed\1.0\embed-5
+Content Type: text/xml
+
+Uri: https://thepastry.nl/wp-json/oembed/1.0/embed?url=https:%2F%2Fthepastry.nl%2Ffaq%2F
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-json\oembed\1.0\embed-2
+Content Type: application/json
+
+Uri: https://thepastry.nl/wp-json/oembed/1.0/embed?url=https:%2F%2Fthepastry.nl%2Ffaq%2F&format=xml
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-json\oembed\1.0\embed-3
+Content Type: text/xml
+
+Uri: https://thepastry.nl/wp-json/oembed/1.0/embed?url=https:%2F%2Fthepastry.nl%2Fproduct%2Fcluster-cake-bessentaart-verjaardagstaart-taart-bestellen%2F
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-json\oembed\1.0\embed-20
+Content Type: application/json
+
+Uri: https://thepastry.nl/wp-json/oembed/1.0/embed?url=https:%2F%2Fthepastry.nl%2Fproduct%2Fcluster-cake-bessentaart-verjaardagstaart-taart-bestellen%2F&format=xml
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-json\oembed\1.0\embed-21
+Content Type: text/xml
+
+Uri: https://thepastry.nl/wp-json/oembed/1.0/embed?url=https:%2F%2Fthepastry.nl%2Fproduct%2Fdriehoeken-cake-limoentaart-verjaardagstaart-taart-bestellen%2F
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-json\oembed\1.0\embed-12
+Content Type: application/json
+
+Uri: https://thepastry.nl/wp-json/oembed/1.0/embed?url=https:%2F%2Fthepastry.nl%2Fproduct%2Fdriehoeken-cake-limoentaart-verjaardagstaart-taart-bestellen%2F&format=xml
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-json\oembed\1.0\embed-13
+Content Type: text/xml
+
+Uri: https://thepastry.nl/wp-json/oembed/1.0/embed?url=https:%2F%2Fthepastry.nl%2Fproduct%2Fhart-chocoladetaart%2F
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-json\oembed\1.0\embed-14
+Content Type: application/json
+
+Uri: https://thepastry.nl/wp-json/oembed/1.0/embed?url=https:%2F%2Fthepastry.nl%2Fproduct%2Fhart-chocoladetaart%2F&format=xml
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-json\oembed\1.0\embed-15
+Content Type: text/xml
+
+Uri: https://thepastry.nl/wp-json/oembed/1.0/embed?url=https:%2F%2Fthepastry.nl%2Fproduct%2Fhoningraat-cake-sinaasappel-mango-verjaardagstaart-taart-bestellen%2F
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-json\oembed\1.0\embed-6
+Content Type: application/json
+
+Uri: https://thepastry.nl/wp-json/oembed/1.0/embed?url=https:%2F%2Fthepastry.nl%2Fproduct%2Fhoningraat-cake-sinaasappel-mango-verjaardagstaart-taart-bestellen%2F&format=xml
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-json\oembed\1.0\embed-7
+Content Type: text/xml
+
+Uri: https://thepastry.nl/wp-json/oembed/1.0/embed?url=https:%2F%2Fthepastry.nl%2Fproduct%2Fkersentaart-cake-verjaardagstaart-taart-bestellen%2F
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-json\oembed\1.0\embed-18
+Content Type: application/json
+
+Uri: https://thepastry.nl/wp-json/oembed/1.0/embed?url=https:%2F%2Fthepastry.nl%2Fproduct%2Fkersentaart-cake-verjaardagstaart-taart-bestellen%2F&format=xml
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-json\oembed\1.0\embed-19
+Content Type: text/xml
+
+Uri: https://thepastry.nl/wp-json/oembed/1.0/embed?url=https:%2F%2Fthepastry.nl%2Fproduct%2Fmondriaan-cake-chocoladetaart-verjaardagstaart-taart-bestellen%2F
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-json\oembed\1.0\embed-10
+Content Type: application/json
+
+Uri: https://thepastry.nl/wp-json/oembed/1.0/embed?url=https:%2F%2Fthepastry.nl%2Fproduct%2Fmondriaan-cake-chocoladetaart-verjaardagstaart-taart-bestellen%2F&format=xml
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-json\oembed\1.0\embed-11
+Content Type: text/xml
+
+Uri: https://thepastry.nl/wp-json/oembed/1.0/embed?url=https:%2F%2Fthepastry.nl%2Fproduct%2Forigami-cake-appeltaart-verjaardagstaart-taart-bestellen%2F
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-json\oembed\1.0\embed-16
+Content Type: application/json
+
+Uri: https://thepastry.nl/wp-json/oembed/1.0/embed?url=https:%2F%2Fthepastry.nl%2Fproduct%2Forigami-cake-appeltaart-verjaardagstaart-taart-bestellen%2F&format=xml
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-json\oembed\1.0\embed-17
+Content Type: text/xml
+
+Uri: https://thepastry.nl/wp-json/oembed/1.0/embed?url=https:%2F%2Fthepastry.nl%2Fproduct%2Frozentaart-cake-frambozentaart-lycheetaart-verjaardagstaart-taart-bestellen%2F
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-json\oembed\1.0\embed-8
+Content Type: application/json
+
+Uri: https://thepastry.nl/wp-json/oembed/1.0/embed?url=https:%2F%2Fthepastry.nl%2Fproduct%2Frozentaart-cake-frambozentaart-lycheetaart-verjaardagstaart-taart-bestellen%2F&format=xml
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-json\oembed\1.0\embed-9
+Content Type: text/xml
+
+Uri: https://thepastry.nl/wp-json/oembed/1.0/embed?url=https:%2F%2Fthepastry.nl%2Fterms-and-conditions-2%2F
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-json\oembed\1.0\embed-22
+Content Type: application/json
+
+Uri: https://thepastry.nl/wp-json/oembed/1.0/embed?url=https:%2F%2Fthepastry.nl%2Fterms-and-conditions-2%2F&format=xml
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-json\oembed\1.0\embed-23
+Content Type: text/xml
+
+Uri: https://thepastry.nl/wp-json/wp/v2/pages/10
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-json\wp\v2\pages\10
+Content Type: application/json
+
+Uri: https://thepastry.nl/wp-json/wp/v2/pages/14
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-json\wp\v2\pages\14
+Content Type: application/json
+
+Uri: https://thepastry.nl/wp-json/wp/v2/pages/33756
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-json\wp\v2\pages\33756
+Content Type: application/json
+
+Uri: https://thepastry.nl/wp-json/wp/v2/pages/693
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-json\wp\v2\pages\693
+Content Type: application/json
+
+Uri: https://thepastry.nl/wp-json/wp/v2/product/41
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-json\wp\v2\product\41
+Content Type: application/json
+
+Uri: https://thepastry.nl/wp-json/wp/v2/product/61
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-json\wp\v2\product\61
+Content Type: application/json
+
+Uri: https://thepastry.nl/wp-json/wp/v2/product/62
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-json\wp\v2\product\62
+Content Type: application/json
+
+Uri: https://thepastry.nl/wp-json/wp/v2/product/63
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-json\wp\v2\product\63
+Content Type: application/json
+
+Uri: https://thepastry.nl/wp-json/wp/v2/product/64
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-json\wp\v2\product\64
+Content Type: application/json
+
+Uri: https://thepastry.nl/wp-json/wp/v2/product/65
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-json\wp\v2\product\65
+Content Type: application/json
+
+Uri: https://thepastry.nl/wp-json/wp/v2/product/66
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-json\wp\v2\product\66
+Content Type: application/json
+
+Uri: https://thepastry.nl/wp-json/wp/v2/product/67
+File Name: C:\Downloaded Web Sites\thepastry.nl\wp-json\wp\v2\product\67
+Content Type: application/json
+
+Uri: https://thepastry.nl/xmlrpc.php?rsd
+File Name: C:\Downloaded Web Sites\thepastry.nl\xmlrpc.php
+Content Type: text/xml
+
+Uri: https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg
+File Name: C:\Downloaded Web Sites\thepastry.nl\wikipedia\commons\6\6b\WhatsApp.svg
+Content Type: image/svg+xml
+
